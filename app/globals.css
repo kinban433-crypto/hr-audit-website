@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #081c2d;
+  --ink: #081c2d;
+  --copper: #1f7a63;
+  --amber: #1f7a63;
+  --mist: #f5f7fa;
+  --cool-gray: #9aa3a8;
+  --line: #e2e8f0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 116px;
+}
+
+body {
+  background: var(--mist);
+  color: var(--ink);
+  font-family: Poppins, "Noto Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "tnum" 1;
+}
+
+::selection {
+  background: #1f7a63;
+  color: #fff;
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase tracking-[0.2em] text-copper;
+  }
+
+  .heading-corporate {
+    @apply font-sans text-[2.4rem] font-semibold leading-[1.08] tracking-tight text-navy sm:text-[3rem] lg:text-[3.35rem];
+  }
+
+  .btn-copper {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-copper px-6 py-3.5 text-[13px] font-bold text-white transition-colors duration-200 hover:bg-copper-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper;
+  }
+
+  .btn-outline-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-white/30 px-6 py-3.5 text-[13px] font-bold text-white transition-colors duration-200 hover:border-copper hover:bg-copper/10;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-line bg-white px-5 py-3 text-[13px] font-semibold text-navy transition-colors hover:border-copper hover:text-copper;
+  }
+
+  .card-line {
+    @apply border border-line bg-white shadow-card;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-[12px] font-semibold text-navy/65 transition-colors hover:border-copper hover:text-copper;
+  }
+
+  .pill-active {
+    @apply border-copper bg-navy text-white hover:text-white;
+  }
+
+  .field {
+    @apply mt-2 w-full rounded-md border border-line bg-white px-4 py-3 text-[13px] text-navy outline-none transition-colors placeholder:text-navy/35 focus:border-copper focus:ring-1 focus:ring-copper;
+  }
+
+  .map-grid {
+    background-color: #eef1f4;
+    background-image:
+      linear-gradient(rgba(11, 25, 44, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(11, 25, 44, 0.055) 1px, transparent 1px),
+      linear-gradient(rgba(200, 109, 37, 0.09) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(200, 109, 37, 0.09) 1px, transparent 1px);
+    background-size: 22px 22px, 22px 22px, 110px 110px, 110px 110px;
+  }
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-up {
+  transform: translateY(22px);
+}
+.reveal-left {
+  transform: translateX(-28px);
+}
+.reveal-right {
+  transform: translateX(28px);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Hairline architectural rules */
+.rule-copper {
+  height: 1px;
+  background: linear-gradient(90deg, var(--copper), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .reveal-up,
+  .reveal-left,
+  .reveal-right {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>HR Audit — baseline HR</title>
+  <path fill="#000" d="M24 44h28v72h44V44h28v136h-28v-40H52v40H24z"/>
+  <path fill="#000" fill-rule="evenodd" d="M130 44h48c30 0 46 14 46 36s-16 36-46 36h-20v84h-28zm28 24v24h18c10 0 16-5 16-12s-6-12-16-12zm22 36 34 60h-32l-30-50z"/>
+  <path fill="#000" d="M24 204h208v12H24z"/>
+</svg>

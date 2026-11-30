@@ -1,0 +1,8 @@
+﻿FirmIntro.tsx:22: <a href="/#services" className="mt-6 inline-flex items-center gap-2 text-[12px] font-bold uppercase tracking-wide text-copper hover:underline">
+Footer.tsx:30: <a href="/#services" className="text-[12px] text-white/60 transition-colors hover:text-white">{item}</a>
+Footer.tsx:44: <a href="/#careers" className="flex items-center gap-2.5 hover:text-white"><Icon name="users" className="h-4 w-4 shrink-0 text-copper-400" />{t.footer.careers}</a>
+Footer.tsx:64: <a href="/#accueil" className="inline-flex shrink-0 items-center gap-2 text-[10px] font-bold uppercase tracking-wide text-white/45 transition-colors hover:text-white">
+Hero.tsx:58: <a href="/#contact" className="btn-copper">
+Hero.tsx:61: <a href="/#creation" className="btn-outline-navy">
+ServiceHighlights.tsx:27: href="/#services"
+ServicesMatrix.tsx:63: <a href="/#contact" className="mt-5 text-[10px] font-bold uppercase tracking-wide text-copper opacity-0 transition-opacity group-hover:opacity-100">
