@@ -51,8 +51,6 @@ export default function Footer() {
             <h3 className="border-b border-white/10 pb-3 text-[11px] font-bold uppercase tracking-[0.16em] text-copper-300">{t.footer.legalTitle}</h3>
             <div className="mt-5 space-y-3 text-[11px] leading-[1.8] text-white/50">
               <p className="font-semibold text-white/75">SARL AU</p>
-              <p>{t.footer.formation}</p>
-              <p className="tabular-nums">{t.footer.identification}</p>
             </div>
           </div>
         </div>
