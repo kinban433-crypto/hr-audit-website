@@ -4,6 +4,7 @@ import { useState } from "react";
 import Icon from "./Icons";
 import Reveal from "./Reveal";
 import { useLang } from "./LanguageProvider";
+import { getServiceHref } from "@/lib/servicesDetail";
 
 export default function ServicesMatrix() {
   const { t, lang } = useLang();
@@ -60,7 +61,7 @@ export default function ServicesMatrix() {
                       </li>
                     ))}
                   </ul>
-                  <a href="/contact" className="mt-5 text-[10px] font-bold uppercase tracking-wide text-copper opacity-0 transition-opacity group-hover:opacity-100">
+                  <a href={getServiceHref(item.title)} className="mt-5 text-[10px] font-bold uppercase tracking-wide text-copper opacity-0 transition-opacity group-hover:opacity-100">
                     {t.services.cta} →
                   </a>
                 </article>

@@ -6,6 +6,7 @@ import Icon from "./Icons";
 import Logo from "./Logo";
 import { useLang } from "./LanguageProvider";
 import { prefillContact } from "@/lib/prefill";
+import { getServiceHref } from "@/lib/servicesDetail";
 
 function CasablancaClock({ label }: { label: string }) {
   const [time, setTime] = useState("--:--");
@@ -153,7 +154,7 @@ export default function Header() {
                           {group.items.map((item: any) => (
                             <li key={item.label}>
                               <a
-                                href="/services"
+                                href={getServiceHref(item.label)}
                                 onClick={() => setOpenMenu(null)}
                                 className="group block"
                               >
@@ -239,7 +240,7 @@ export default function Header() {
                   <p className="text-[12px] font-bold text-navy">{group.title}</p>
                   <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
                     {group.items.map((item: any) => (
-                      <a key={item.label} href="/services" onClick={() => setMobileOpen(false)} className="text-[11px] text-navy/60">
+                      <a key={item.label} href={getServiceHref(item.label)} onClick={() => setMobileOpen(false)} className="text-[11px] text-navy/60">
                         {item.label}
                       </a>
                     ))}

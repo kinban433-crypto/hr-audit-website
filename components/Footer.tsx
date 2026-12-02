@@ -4,6 +4,7 @@ import Link from "next/link";
 import Icon from "./Icons";
 import Logo from "./Logo";
 import { useLang } from "./LanguageProvider";
+import { getServiceHref } from "@/lib/servicesDetail";
 
 export default function Footer() {
   const { t } = useLang();
@@ -27,7 +28,7 @@ export default function Footer() {
             <ul className="mt-5 space-y-3">
               {t.footer.services.map((item: string) => (
                 <li key={item}>
-                  <a href="/services" className="text-[12px] text-white/60 transition-colors hover:text-white">{item}</a>
+                  <a href={getServiceHref(item)} className="text-[12px] text-white/60 transition-colors hover:text-white">{item}</a>
                 </li>
               ))}
             </ul>
