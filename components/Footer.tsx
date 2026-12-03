@@ -77,9 +77,8 @@ export default function Footer() {
           </button>
         </div>
 
-        <div className="flex flex-col gap-2 py-6 text-[10px] text-white/35 sm:flex-row sm:items-center sm:justify-between">
+        <div className="py-6 text-[10px] text-white/35">
           <p>© {new Date().getFullYear()} — {t.links.site}</p>
-          <p>{t.footer.photoCredit}</p>
         </div>
       </div>
     </footer>

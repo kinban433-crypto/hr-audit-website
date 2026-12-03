@@ -503,8 +503,6 @@ export const translations: Record<Lang, any> = {
       whatsapp: "Chat WhatsApp",
       careers: "Carrières — Envoyer un CV",
       top: "Retour en haut",
-      photoCredit:
-        "Photographies : Casablanca via Pexels · Espace de travail © Thecommondesk, CC BY-SA 4.0 (Wikimedia Commons).",
       regulatory: "Mentions légales",
       privacy: "Confidentialité",
       cookies: "Cookies",
@@ -1169,8 +1167,6 @@ export const translations: Record<Lang, any> = {
       whatsapp: "WhatsApp chat",
       careers: "Careers — Send your CV",
       top: "Back to top",
-      photoCredit:
-        "Photographs: Casablanca via Pexels · Workspace © Thecommondesk, CC BY-SA 4.0 (Wikimedia Commons).",
       regulatory: "Legal notice",
       privacy: "Privacy",
       cookies: "Cookies",
