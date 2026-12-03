@@ -40,18 +40,6 @@ export default function FirmIntro() {
             </div>
           </Reveal>
         </div>
-
-        <div className="mt-16 grid grid-cols-1 border-l border-t border-line sm:grid-cols-2 lg:grid-cols-4">
-          {t.firm.metrics.map((metric: any, i: number) => (
-            <Reveal key={metric.value} delay={i * 60}>
-              <div className="h-full border-b border-r border-line p-7">
-                <span className="text-[10px] font-bold tabular-nums text-copper">0{i + 1}</span>
-                <p className="mt-5 text-[32px] font-semibold leading-none tracking-tight tabular-nums text-navy">{metric.value}</p>
-                <p className="mt-4 max-w-[220px] text-[12px] leading-relaxed text-navy/55">{metric.label}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
       </div>
     </section>
   );

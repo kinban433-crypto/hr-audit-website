@@ -1,12 +1,8 @@
 "use client";
 
 import Hero from "@/components/Hero";
-import KeyFigures from "@/components/KeyFigures";
 import FirmIntro from "@/components/FirmIntro";
 import ServiceHighlights from "@/components/ServiceHighlights";
-import Differentiators from "@/components/Differentiators";
-import Industries from "@/components/Industries";
-import Insights from "@/components/Insights";
 import { useLang } from "@/components/LanguageProvider";
 
 export default function HomePage() {
@@ -14,12 +10,8 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <KeyFigures />
       <FirmIntro />
       <ServiceHighlights />
-      <Differentiators />
-      <Industries />
-      <Insights />
       <section className="bg-navy py-16 text-white">
         <div className="container-shell flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
           <div>
