@@ -64,6 +64,20 @@ export default function Hero() {
               </a>
             </div>
           </Reveal>
+
+          {copy.hero.facts.length ? (
+            <div className="mt-10 border-t border-white/10 pt-6">
+              <div className="grid grid-cols-2 gap-x-8 gap-y-6 lg:grid-cols-4">
+                {copy.hero.facts.map((fact) => (
+                  <div key={fact.id} className="flex flex-col">
+                    <span className="text-[11px] font-bold text-copper">{fact.n}</span>
+                    <p className="mt-2 text-[28px] font-semibold leading-tight text-white">{fact.value}</p>
+                    <p className="mt-2 text-[11px] leading-relaxed text-white/60">{fact.label}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ) : null}
         </div>
 
         <span className="absolute bottom-8 right-5 hidden text-right text-[10px] font-bold uppercase tracking-[0.18em] text-white/55 lg:block">

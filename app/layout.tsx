@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: canonical("/") },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "HR AUDIT — Audit, Fiscalité & Offshoring à Casablanca",
+    title: "HR AUDIT — Audit, Expertise comptable, Fiscalité & Offshoring à Casablanca",
     description:
       "Cabinet indépendant à Aïn Chock, Casablanca : audit, expertise comptable, fiscalité, création d'entreprise et offshoring.",
     url: canonical("/"),
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "HR AUDIT — Audit, Fiscalité & Offshoring à Casablanca",
+    title: "HR AUDIT — Audit, Expertise comptable, Fiscalité & Offshoring à Casablanca",
     description:
       "Cabinet indépendant à Aïn Chock, Casablanca : audit, expertise comptable, fiscalité, création d'entreprise et offshoring.",
   },
