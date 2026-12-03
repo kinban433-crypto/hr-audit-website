@@ -311,6 +311,10 @@ export const translations: Record<Lang, any> = {
       cityLabel: "Casablanca, Maroc",
       cityNote: "Un cabinet à taille humaine, au cœur d'Aïn Chock.",
       cityTag: "Aïn Chock · 20470",
+      photoTag: "Rejoindre HR AUDIT",
+      photoLabel: "Une équipe à taille humaine",
+      photoNote: "Des dossiers variés, des méthodes exigeantes et un interlocuteur à chaque étape.",
+      photoAlt: "Équipe travaillant sur des ordinateurs portables dans un espace de travail lumineux",
     },
 
     differentiators: {
@@ -500,7 +504,7 @@ export const translations: Record<Lang, any> = {
       careers: "Carrières — Envoyer un CV",
       top: "Retour en haut",
       photoCredit:
-        "Photographies : Casablanca via Pexels.",
+        "Photographies : Casablanca via Pexels · Espace de travail © Thecommondesk, CC BY-SA 4.0 (Wikimedia Commons).",
       regulatory: "Mentions légales",
       privacy: "Confidentialité",
       cookies: "Cookies",
@@ -973,6 +977,10 @@ export const translations: Record<Lang, any> = {
       cityLabel: "Casablanca, Morocco",
       cityNote: "A human-scale firm in the heart of Aïn Chock.",
       cityTag: "Aïn Chock · 20470",
+      photoTag: "Join HR AUDIT",
+      photoLabel: "A human-scale team",
+      photoNote: "Varied work, rigorous methods and one point of contact at every step.",
+      photoAlt: "Team working on laptops in a bright workspace",
     },
 
     differentiators: {
@@ -1162,7 +1170,7 @@ export const translations: Record<Lang, any> = {
       careers: "Careers — Send your CV",
       top: "Back to top",
       photoCredit:
-        "Photographs: Casablanca via Pexels.",
+        "Photographs: Casablanca via Pexels · Workspace © Thecommondesk, CC BY-SA 4.0 (Wikimedia Commons).",
       regulatory: "Legal notice",
       privacy: "Privacy",
       cookies: "Cookies",

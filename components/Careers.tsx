@@ -64,16 +64,16 @@ export default function Careers() {
         <div className="mt-12 grid gap-px border border-line bg-line lg:grid-cols-[.92fr_1.08fr]">
           {/* Casablanca visual panel */}
           <div className="relative min-h-[420px] overflow-hidden bg-teal-deep">
-            <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/casablanca-building.jpg')" }} role="img" aria-label={c.cityLabel} />
+            <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/careers-team.jpg')" }} role="img" aria-label={c.photoAlt} />
             <div className="pointer-events-none absolute inset-0 bg-teal-deep/55" />
             <div className="absolute inset-x-0 top-0 flex items-start justify-between p-7">
               <span className="border border-white/30 bg-teal-deep/60 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-white backdrop-blur-sm">
-                {c.cityTag}
+                {c.photoTag}
               </span>
             </div>
             <div className="absolute inset-x-0 bottom-0 border-t border-white/20 bg-teal-deep/75 p-7 backdrop-blur-sm">
-              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-copper-300">{c.cityLabel}</p>
-              <p className="mt-2 text-[13px] leading-relaxed text-white/70">{c.cityNote}</p>
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-copper-300">{c.photoLabel}</p>
+              <p className="mt-2 text-[13px] leading-relaxed text-white/70">{c.photoNote}</p>
             </div>
           </div>
 
