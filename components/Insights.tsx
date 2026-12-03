@@ -64,7 +64,7 @@ export default function Insights() {
               </span>
             </div>
             <div className="relative hidden min-h-[220px] overflow-hidden border border-line bg-teal-deep lg:block">
-              <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/casablanca-street.jpg')" }} aria-hidden="true" />
+              <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "url('/images/casablanca-street.jpg')" }} role="img" aria-label="Casablanca, Maroc" />
               <div className="absolute inset-0 bg-teal-deep/35" />
               <span className="absolute bottom-5 left-5 border-l-2 border-teal-300 pl-3 text-[10px] font-bold uppercase tracking-[0.18em] text-white">01 / {t.insights.featured.category}</span>
             </div>

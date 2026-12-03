@@ -30,7 +30,8 @@ export default function ServiceHighlights() {
                 <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
                   style={{ backgroundImage: `url('${tile.image}')`, backgroundPosition: tile.position }}
-                  aria-hidden="true"
+                  role="img"
+                  aria-label={`Casablanca, Maroc — ${tile.title}`}
                 />
                 <div className="absolute inset-0 bg-[linear-gradient(0deg,rgba(8,28,45,.92)_0%,rgba(8,28,45,.35)_100%)]" />
                 <div className="relative flex items-center justify-between">

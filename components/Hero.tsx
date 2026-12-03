@@ -36,7 +36,8 @@ export default function Hero() {
           backgroundImage: "url('/images/casablanca-hero.jpg')",
           transform: `translateY(${parallax}px) scale(1.06)`,
         }}
-        aria-hidden="true"
+        role="img"
+        aria-label="Casablanca, Maroc — vue de la ville"
       />
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(8,28,45,.96)_0%,rgba(8,28,45,.78)_55%,rgba(8,28,45,.42)_100%)]" />
       <div className="pointer-events-none absolute inset-y-0 right-[8%] hidden w-px bg-white/10 lg:block" />
