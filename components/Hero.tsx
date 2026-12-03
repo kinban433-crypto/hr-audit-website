@@ -33,7 +33,7 @@ export default function Hero() {
       <div
         className="absolute -top-12 left-0 right-0 h-[calc(100%+96px)] bg-cover bg-center will-change-transform"
         style={{
-          backgroundImage: "url('/images/casablanca-hero.jpg')",
+          backgroundImage: "url('/images/casablanca-towers.jpg')",
           transform: `translateY(${parallax}px) scale(1.06)`,
         }}
         role="img"
