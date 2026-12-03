@@ -191,7 +191,7 @@ export default function Contact() {
                     <button type="button" onClick={sendEmail} className="btn-copper flex-1 !rounded-sm">
                       {t.contact.buttons.send} <Icon name="mail" className="h-4 w-4" />
                     </button>
-                    <button type="button" onClick={sendWhatsapp} className="inline-flex flex-1 items-center justify-center gap-2 bg-signal px-5 py-3.5 text-[13px] font-bold text-white transition-colors hover:bg-[#116936]">
+                    <button type="button" onClick={sendWhatsapp} className="inline-flex flex-1 items-center justify-center gap-2 bg-signal px-5 py-3.5 text-[13px] font-bold text-white transition-colors hover:bg-signalDark">
                       <Icon name="whatsapp" className="h-4 w-4" /> {t.contact.buttons.whatsapp}
                     </button>
                   </div>

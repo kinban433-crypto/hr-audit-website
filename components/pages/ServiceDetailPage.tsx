@@ -287,7 +287,7 @@ export default function ServiceDetailPage({ slug }: { slug: string }) {
           <div className="mt-8 grid gap-px border-l border-t border-line md:grid-cols-3">
             {related.map((item, i) => (
               <Reveal key={item.slug} delay={i * 60}>
-                <Link href={item.href} className="group flex h-full flex-col border-b border-r border-line bg-mist p-7 transition-colors hover:bg-[#FCFAF7]">
+                <Link href={item.href} className="group flex h-full flex-col border-b border-r border-line bg-mist p-7 transition-colors hover:bg-wash">
                   <span className="text-[10px] font-bold tabular-nums text-copper">{String(i + 1).padStart(2, "0")}</span>
                   <h3 className="mt-6 text-[16px] font-semibold leading-snug tracking-tight text-navy group-hover:text-copper">
                     {item.title}

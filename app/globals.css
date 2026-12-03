@@ -1,3 +1,5 @@
+/* Hallmark · v2.0.0 · custom · brand: HR AUDIT (locked) · shape: existing corporate site · hero: restrained · nav: header · footer: four-column · surface: absolute · posture: restrained · theme: custom by request */
+/* critique: the site predates this skill; only non-brand Floor fixes were applied, brand signature kept; brand conflicts recorded in AGENTS.md */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap");
 
 @tailwind base;
@@ -12,24 +14,52 @@
   --mist: #f5f7fa;
   --cool-gray: #9aa3a8;
   --line: #e2e8f0;
+  --font-body: Poppins, "Noto Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  --map-bg: #eef1f4;
+  --map-road: rgba(11, 25, 44, 0.055);
+  --map-grid-line: rgba(200, 109, 37, 0.09);
 }
 
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 116px;
+  overflow-x: clip;
 }
 
 body {
   background: var(--mist);
   color: var(--ink);
-  font-family: Poppins, "Noto Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   font-feature-settings: "tnum" 1;
+  overflow-x: clip;
+}
+
+/* Hallmark Floor 26a: every interactive element gets an instant focus ring. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 2px;
+}
+
+/* Hallmark Floor 27: every animation has a reduced-motion fallback. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex]):active {
+  opacity: 0.85;
 }
 
 ::selection {
-  background: #1f7a63;
-  color: #fff;
+  background: var(--copper);
+  color: var(--mist);
 }
 
 @layer components {
@@ -74,33 +104,33 @@ body {
   }
 
   .map-grid {
-    background-color: #eef1f4;
+    background-color: var(--map-bg);
     background-image:
-      linear-gradient(rgba(11, 25, 44, 0.055) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(11, 25, 44, 0.055) 1px, transparent 1px),
-      linear-gradient(rgba(200, 109, 37, 0.09) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(200, 109, 37, 0.09) 1px, transparent 1px);
+      linear-gradient(var(--map-road) 1px, transparent 1px),
+      linear-gradient(90deg, var(--map-road) 1px, transparent 1px),
+      linear-gradient(var(--map-grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--map-grid-line) 1px, transparent 1px);
     background-size: 22px 22px, 22px 22px, 110px 110px, 110px 110px;
   }
 }
 
-/* Scroll reveal */
-.reveal {
+/* Scroll reveal — visible by default; hidden only when JS is available (Hallmark Floor 62) */
+.js .reveal {
   opacity: 0;
   transform: translateY(22px);
   transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
-.reveal-up {
+.js .reveal-up {
   transform: translateY(22px);
 }
-.reveal-left {
+.js .reveal-left {
   transform: translateX(-28px);
 }
-.reveal-right {
+.js .reveal-right {
   transform: translateX(28px);
 }
-.reveal.is-visible {
+.js .reveal.is-visible {
   opacity: 1;
   transform: none;
 }
@@ -115,10 +145,10 @@ body {
   html {
     scroll-behavior: auto;
   }
-  .reveal,
-  .reveal-up,
-  .reveal-left,
-  .reveal-right {
+  .js .reveal,
+  .js .reveal-up,
+  .js .reveal-left,
+  .js .reveal-right {
     opacity: 1;
     transform: none;
     transition: none;

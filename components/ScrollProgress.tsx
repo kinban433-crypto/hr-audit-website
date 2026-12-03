@@ -28,8 +28,8 @@ export default function ScrollProgress() {
   return (
     <div className="fixed inset-x-0 top-0 z-[70] h-[2px] bg-transparent" aria-hidden="true">
       <div
-        className="h-full bg-copper transition-[width] duration-150 ease-out"
-        style={{ width: `${progress}%` }}
+        className="h-full w-full origin-left bg-copper transition-transform duration-150 ease-out motion-reduce:transition-none"
+        style={{ transform: `scaleX(${progress / 100})` }}
       />
     </div>
   );

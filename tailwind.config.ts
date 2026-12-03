@@ -47,6 +47,8 @@ const config: Config = {
           signal: "#1F7A63",
         },
         signal: "#15803D",
+        signalDark: "#116936",
+        wash: "#FCFAF7",
         line: "#E2E8F0",
       },
       fontFamily: {

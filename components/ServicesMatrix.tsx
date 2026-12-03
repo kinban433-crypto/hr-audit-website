@@ -46,7 +46,7 @@ export default function ServicesMatrix() {
             const secondary = lang === "fr" ? item.en : item.title;
             return (
               <Reveal key={item.title} delay={i * 40}>
-                <article className="group flex h-full flex-col border-b border-r border-line bg-white p-6 transition-colors hover:bg-[#FCFAF7]">
+                <article className="group flex h-full flex-col border-b border-r border-line bg-white p-6 transition-colors hover:bg-wash">
                   <span className="flex h-10 w-10 items-center justify-center border border-copper/30 text-copper transition-colors group-hover:bg-copper group-hover:text-white">
                     <Icon name={item.icon} className="h-5 w-5" />
                   </span>
