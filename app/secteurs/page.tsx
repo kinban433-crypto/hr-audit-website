@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageH1 from "@/components/PageH1";
 import IndustriesPage from "@/components/pages/IndustriesPage";
 import { canonical } from "@/lib/site";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <h1 className="sr-only">Secteurs d'intervention — HR AUDIT</h1>
+      <PageH1 fr="Secteurs d'intervention — HR AUDIT" en="Industries we serve — HR AUDIT" />
       <IndustriesPage />
     </>
   );

@@ -12,29 +12,19 @@ export default function Offshoring() {
   return (
     <>
       {/* A. Hero */}
-      <section id="offshoring" className="border-y border-white/10 bg-teal-navy py-20 text-white sm:py-24">
+      <section id="offshoring" className="border-y border-white/10 bg-teal-navy pb-20 pt-32 text-white sm:pb-24 sm:pt-36">
         <div className="container-shell grid gap-12 lg:grid-cols-[1.25fr_.75fr] lg:items-end">
           <div>
-            <Reveal>
+            <div>
               <span className="eyebrow !text-copper-300">{o.eyebrow}</span>
               <h2 className="mt-5 max-w-[860px] text-[32px] font-semibold leading-[1.12] tracking-tight text-white sm:text-[44px]">
                 {o.title}
               </h2>
               <p className="mt-6 max-w-[780px] text-[14px] leading-[1.9] text-white/65">{o.subtitle}</p>
-            </Reveal>
-            <Reveal delay={100}>
-              <div className="mt-9 flex flex-wrap gap-2">
-                {o.benefits.map((benefit: string, i: number) => (
-                  <span key={benefit} className="inline-flex items-center gap-2 border border-white/20 bg-white/[0.04] px-4 py-2.5 text-[11px] font-semibold text-white/80">
-                    <Icon name="check" className="h-3.5 w-3.5 text-copper-300" /> {benefit}
-                    <span className="ml-1 text-[9px] tabular-nums text-white/30">0{i + 1}</span>
-                  </span>
-                ))}
-              </div>
-            </Reveal>
+            </div>
           </div>
 
-          <Reveal delay={120}>
+          <div>
             <div className="border border-white/15 bg-white/[0.04] p-7">
               <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-white/40">BPO Finance</p>
               <ul className="mt-5 space-y-3 text-[12px] text-white/70">
@@ -49,7 +39,7 @@ export default function Offshoring() {
               </button>
               <p className="mt-4 text-[10px] leading-relaxed text-white/40">{o.note}</p>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 

@@ -24,10 +24,8 @@ const copy = {
     ],
     storyEyebrow: "01 / Notre histoire",
     storyTitle: "Un cabinet à taille humaine, une exigence internationale.",
-    storyP1:
-      "Nous sommes un cabinet indépendant, installé à Aïn Chock à Casablanca depuis 2017. Nous travaillons avec des PME marocaines, des groupes et des filiales étrangères — toujours avec la même exigence et la même discrétion, quel que soit la taille du dossier.",
     storyP2:
-      "Nos méthodes suivent les normes marocaines et internationales, et notre réseau en Europe, en Afrique et au Moyen-Orient nous aide sur les projets transfrontaliers. Mais nous restons un cabinet à taille humaine : vous nous appelez, nous vous répondons, et nous connaissons votre dossier.",
+      "Nos méthodes suivent les normes marocaines et internationales. Mais nous restons un cabinet à taille humaine : vous nous appelez, nous vous répondons, et nous connaissons votre dossier.",
     valuesEyebrow: "02 / Ce qui nous distingue",
     valuesTitle: "Quatre engagements qui tiennent dans la durée.",
     methodEyebrow: "03 / Notre méthode",
@@ -76,10 +74,8 @@ const copy = {
     ],
     storyEyebrow: "01 / Our story",
     storyTitle: "A human-scale firm with international standards.",
-    storyP1:
-      "We are an independent firm based in Aïn Chock, Casablanca since 2017. We work with Moroccan SMEs, groups and foreign subsidiaries — always with the same care and the same discretion, whatever the size of the engagement.",
     storyP2:
-      "Our methods meet Moroccan and international standards, and our network in Europe, Africa and the Middle East supports cross-border projects. Yet we remain a human-scale firm: you call, we answer, and we know your file.",
+      "Our methods meet Moroccan and international standards. But we're still a human-scale firm: you call, we pick up, and we know your file.",
     valuesEyebrow: "02 / What sets us apart",
     valuesTitle: "Four commitments that hold over time.",
     methodEyebrow: "03 / Our method",
@@ -199,8 +195,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={80} from="right">
             <div className="space-y-6">
-              <p className="text-[15px] leading-[1.95] text-navy/75 sm:text-[16px]">{c.storyP1}</p>
-              <p className="text-[13px] leading-[1.95] text-navy/60">{c.storyP2}</p>
+              <p className="text-[15px] leading-[1.95] text-navy/75 sm:text-[16px]">{c.storyP2}</p>
             </div>
           </Reveal>
         </div>

@@ -31,7 +31,6 @@ export const translations: Record<Lang, any> = {
       offshoring: "Offshoring",
       careers: "Carrières",
       industries: "Secteurs",
-      insights: "Perspectives",
       about: "À Propos",
       contact: "Contactez-nous",
       menu: "Menu",
@@ -79,7 +78,7 @@ export const translations: Record<Lang, any> = {
         email: "Par e-mail",
         whatsapp: "Sur WhatsApp",
         details: "Nos coordonnées",
-        subtitle: "Une réponse sous 24 h ouvrées.",
+        subtitle: "Une réponse à votre message.",
       },
       viewAll: "Voir toutes les expertises →",
     },
@@ -98,8 +97,8 @@ export const translations: Record<Lang, any> = {
     firm: {
       eyebrow: "À propos du cabinet",
       title: "Indépendant par conviction, international par méthode, proche par choix.",
-      p1: "Nous sommes un cabinet indépendant, installé à Aïn Chock à Casablanca depuis 2017. Nous travaillons avec des PME marocaines, des groupes et des filiales étrangères — toujours avec la même exigence et la même discrétion, quel que soit la taille du dossier.",
-      p2: "Nos méthodes suivent les normes marocaines et internationales, et notre réseau en Europe, en Afrique et au Moyen-Orient nous aide sur les projets transfrontaliers. Mais nous restons un cabinet à taille humaine : vous nous appelez, nous vous répondons, et nous connaissons votre dossier.",
+      p1: "Nous sommes un cabinet indépendant, installé à Aïn Chock à Casablanca depuis 2017. Nous travaillons avec des PME marocaines, des groupes et des filiales étrangères — toujours avec la même exigence et la même discrétion, quelle que soit la taille du dossier.",
+      p2: "Nos méthodes suivent les normes marocaines et internationales. Mais nous restons un cabinet à taille humaine : vous nous appelez, nous vous répondons, et nous connaissons votre dossier.",
       metrics: [
         { value: "2017", label: "Immatriculé à Casablanca (RC 375243)" },
         { value: "5–10 Jours", label: "Création de société clé en main au Maroc" },
@@ -265,7 +264,7 @@ export const translations: Record<Lang, any> = {
     },
 
     offshoring: {
-      eyebrow: "Offshoring & BPO Finance • Casablanca",
+      eyebrow: "Offshoring & BPO Finance",
       title: "Entreprises et cabinets étrangers : externalisez vos fonctions support financières au Maroc.",
       subtitle:
         "Comptabilité, fournisseurs, clients, paie et reporting : une équipe dédiée à Casablanca, qui travaille avec vos méthodes, vos outils et vos délais.",
@@ -280,10 +279,10 @@ export const translations: Record<Lang, any> = {
       whyEyebrow: "Externalisation",
       whyTitle: "Pourquoi externaliser vos fonctions finance au Maroc",
       whyItems: [
-        { title: "Réduction des coûts", desc: "Un centre de services à Casablanca réduit les charges opérationnelles tout en conservant un haut niveau de qualité et de conformité." },
+        { title: "Réduction des coûts", desc: "Un centre de services à Casablanca réduit les charges opérationnelles." },
         { title: "Équipes qualifiées et multilingues", desc: "Des équipes francophones et anglophones, formées à vos méthodes et à vos outils, intégrées à votre organisation." },
         { title: "Fuseau horaire aligné", desc: "Le même fuseau horaire que l'Europe facilite les échanges quotidiens et les clôtures en temps réel." },
-        { title: "Supervision par un cabinet d'audit", desc: "Un contrôle qualité et une traçabilité assurés par un cabinet d'audit, gage de fiabilité et de conformité." },
+        { title: "Supervision par un cabinet d'audit", desc: "Un contrôle qualité et une traçabilité assurés par un cabinet d'audit." },
       ],
       scopeEyebrow: "Périmètre BPO",
       scopeTitle: "Un périmètre BPO Finance complet",
@@ -374,97 +373,10 @@ export const translations: Record<Lang, any> = {
       ],
     },
 
-    insights: {
-      eyebrow: "Perspectives & veille",
-      title: "Des analyses utiles aux décisions des dirigeants.",
-      subtitle: "Droit des sociétés, fiscalité, audit et offshoring : nos regards sur l'actualité marocaine et internationale.",
-      category: "Catégorie",
-      read: "Lire l'article",
-      close: "Fermer",
-      featured: {
-        category: "Droit des sociétés",
-        date: "12 Novembre 2026",
-        readTime: "6 min de lecture",
-        title: "Créer sa société au Maroc : comparatif stratégique entre SARL, SARL AU et SAS",
-        excerpt: "Forme juridique, capital, gouvernance et obligations d'audit : les critères qui déterminent le bon choix à la constitution.",
-        body: [
-          "Au Maroc, le choix de la forme juridique conditionne la gouvernance, la fiscalité et les obligations de certification des comptes. La SARL reste la structure la plus courante pour les PME : le capital y est librement fixé et la responsabilité des associés est limitée à leurs apports.",
-          "La SARL AU (associé unique) convient à l'entrepreneur seul ou à une filiale détenue à 100 % : elle offre une personnalité morale distincte tout en conservant une gestion simple. La SAS, et la SASU lorsqu'il n'y a qu'un associé, offre une souplesse contractuelle maximale dans la rédaction des statuts.",
-          "La SA, enfin, s'impose pour les projets de plus grande envergure : capital minimum de 300 000 DH sans appel public à l'épargne, gouvernance structurée et commissaire aux comptes dès la constitution. Dans tous les cas, une analyse en amont permet d'éviter une restructuration coûteuse quelques mois plus tard.",
-        ],
-      },
-      items: [
-        {
-          category: "Fiscalité",
-          date: "28 Octobre 2026",
-          readTime: "5 min de lecture",
-          title: "Loi de Finances Maroc : mesures fiscales clés et incitations à l'investissement",
-          excerpt: "Ce que les dirigeants et investisseurs doivent anticiper pour la prochaine échéance fiscale.",
-          body: [
-            "La Loi de Finances annuelle redessine régulièrement les paramètres de l'impôt sur les sociétés, de la TVA et des régimes d'investissement. Une veille active permet d'identifier les incitations applicables aux secteurs prioritaires et aux projets d'exportation.",
-            "Pour les groupes, l'attention se porte également sur les prix de transfert, la documentation exigible et les conventions fiscales applicables aux flux transfrontaliers.",
-            "Notre recommandation : traduire ces évolutions en scénarios chiffrés avant la clôture, afin d'ajuster les décisions d'investissement et de distribution en connaissance de cause.",
-          ],
-        },
-        {
-          category: "Audit",
-          date: "09 Octobre 2026",
-          readTime: "7 min de lecture",
-          title: "Commissariat aux comptes et audit interne : sécuriser la croissance des PME marocaines",
-          excerpt: "Au-delà de l'obligation légale, le contrôle interne devient un levier de pilotage et de confiance.",
-          body: [
-            "Le commissariat aux comptes devient obligatoire lorsque les seuils légaux sont franchis, et dès la création pour les sociétés anonymes. Mais l'intérêt de l'audit dépasse largement la conformité : il améliore la fiabilité de l'information financière et la qualité des décisions.",
-            "Pour une PME en croissance, cartographier les processus clés — ventes, achats, paie, trésorerie — permet d'identifier les risques avant qu'ils ne deviennent des pertes.",
-            "Un dispositif d'audit interne proportionné, associé à une mission de commissariat aux comptes rigoureuse, rassure également les banques, les investisseurs et les partenaires étrangers.",
-          ],
-        },
-        {
-          category: "Offshoring",
-          date: "22 Septembre 2026",
-          readTime: "5 min de lecture",
-          title: "Externalisation comptable et Offshoring à Casablanca : structurer un back-office performant",
-          excerpt: "Purchase-to-Pay, Order-to-Cash et reporting : comment organiser une équipe dédiée au Maroc.",
-          body: [
-            "Externaliser les fonctions support financières au Maroc permet de réduire les coûts tout en conservant un haut niveau de qualité, à condition de cadrer les processus, les contrôles et les livrables.",
-            "Une équipe dédiée, francophone et anglophone, travaillant dans le même fuseau horaire que l'Europe, facilite la collaboration quotidienne avec les directions financières internationales.",
-            "La supervision par un cabinet d'audit garantit le respect des standards du groupe et la traçabilité des traitements, deux conditions essentielles pour une relation d'externalisation durable.",
-          ],
-        },
-      ],
-    },
-
-    faq: {
-      eyebrow: "Questions fréquentes",
-      title: "Les réponses à vos questions, avant de vous lancer.",
-      subtitle: "Création de société, capital, investissement étranger, commissariat aux comptes et suivi comptable.",
-      items: [
-        {
-          q: "Combien de temps faut-il pour créer une société au Maroc ?",
-          a: "5 à 10 jours ouvrés une fois le dossier complet. Ce délai couvre la préparation des statuts, l'obtention des identifiants fiscaux (IF / ICE), l'immatriculation au Registre du Commerce et les publications légales.",
-        },
-        {
-          q: "Y a-t-il un capital minimum pour créer une SARL ou SARL AU ?",
-          a: "Non. Le capital social d'une SARL et d'une SARL AU est librement fixé par les associés. Il doit néanmoins rester cohérent avec le projet et peut être augmenté ultérieurement. La SA requiert en revanche un capital minimum de 300 000 DH hors appel public à l'épargne.",
-        },
-        {
-          q: "Un investisseur étranger peut-il créer une société à 100 % au Maroc ?",
-          a: "Oui, dans la quasi-totalité des secteurs d'activité, avec liberté de rapatriement des bénéfices. Nous accompagnons la structuration juridique, les formalités de change et l'ouverture des comptes bancaires.",
-        },
-        {
-          q: "Quand la nomination d'un Commissaire aux Comptes est-elle obligatoire ?",
-          a: "Dès le franchissement des seuils légaux de chiffre d'affaires, notamment 50 millions de DH HT pour les SARL/SAS, ou dès la constitution pour les SA. Les statuts peuvent également rendre la nomination obligatoire avant ces seuils.",
-        },
-        {
-          q: "Proposez-vous la domiciliation et la tenue comptable après la création ?",
-          a: "Oui. Nous assurons un accompagnement complet : tenue comptable, déclarations fiscales, paie et déclarations CNSS, ainsi que le secrétariat juridique annuel de votre société.",
-        },
-      ],
-    },
-
     contact: {
-      eyebrow: "Get in touch / Demande de devis",
+      eyebrow: "Nous contacter / Demande de devis",
       title: "Parlons de votre projet et de vos échéances.",
-      subtitle: "Racontez-nous votre projet en quelques lignes. Nous vous répondons sous 24 h ouvrées, par e-mail ou sur WhatsApp.",
+      subtitle: "Racontez-nous votre projet en quelques lignes, par e-mail ou sur WhatsApp.",
       fields: {
         help: "Comment pouvons-nous vous aider ? *",
         helpPlaceholder: "Sélectionnez un sujet",
@@ -542,7 +454,7 @@ export const translations: Record<Lang, any> = {
       updated: "Dernière mise à jour : 30 novembre 2026",
       back: "Retour à l'accueil",
       question: "Une question sur ce document ?",
-      questionText: "Écrivez au cabinet, nous vous répondons sous 24 h ouvrées.",
+      questionText: "Écrivez au cabinet, nous vous répondrons.",
       close: "Fermer",
       docs: [
         { id: "mentions-legales", label: "Mentions légales" },
@@ -723,7 +635,6 @@ export const translations: Record<Lang, any> = {
       offshoring: "Offshoring",
       careers: "Careers",
       industries: "Industries",
-      insights: "Insights",
       about: "About",
       contact: "Contact us",
       menu: "Menu",
@@ -771,7 +682,7 @@ export const translations: Record<Lang, any> = {
         email: "By email",
         whatsapp: "On WhatsApp",
         details: "Our details",
-        subtitle: "A reply within one business day.",
+        subtitle: "We reply to every message.",
       },
       viewAll: "See all expertise →",
     },
@@ -791,7 +702,7 @@ export const translations: Record<Lang, any> = {
       eyebrow: "About the firm",
       title: "Independent by conviction, international by method, close by choice.",
       p1: "We're an independent firm in Aïn Chock, Casablanca, here since 2017. We work with Moroccan SMEs, groups and foreign subsidiaries — with the same care and the same discretion, whatever the size of the brief.",
-      p2: "Our methods meet Moroccan and international standards, and our network in Europe, Africa and the Middle East helps on cross-border projects. But we're still a human-scale firm: you call, we pick up, and we know your file.",
+      p2: "Our methods meet Moroccan and international standards. But we're still a human-scale firm: you call, we pick up, and we know your file.",
       metrics: [
         { value: "2017", label: "Registered in Casablanca (RC 375243)" },
         { value: "5–10 Days", label: "Turnkey company formation in Morocco" },
@@ -957,7 +868,7 @@ export const translations: Record<Lang, any> = {
     },
 
     offshoring: {
-      eyebrow: "Offshoring & BPO Finance • Casablanca",
+      eyebrow: "Offshoring & BPO Finance",
       title: "Foreign companies and firms: outsource your finance support functions to Morocco.",
       subtitle:
         "Accounting, payables, receivables, payroll and reporting: a dedicated team in Casablanca working with your methods, your tools and your deadlines.",
@@ -972,10 +883,10 @@ export const translations: Record<Lang, any> = {
       whyEyebrow: "Outsourcing",
       whyTitle: "Why outsource your finance functions to Morocco",
       whyItems: [
-        { title: "Lower operating costs", desc: "A service center in Casablanca reduces operating expenses while preserving a high level of quality and compliance." },
+        { title: "Lower operating costs", desc: "A service center in Casablanca reduces operating expenses." },
         { title: "Qualified, multilingual teams", desc: "French- and English-speaking teams trained on your methods and tools, embedded within your organization." },
         { title: "Aligned time zone", desc: "The same time zone as Europe makes daily exchanges and real-time closes straightforward." },
-        { title: "Supervision by an audit firm", desc: "Quality control and traceability guaranteed by an audit firm, a mark of reliability and compliance." },
+        { title: "Supervision by an audit firm", desc: "Quality control and traceability provided by an audit firm." },
       ],
       scopeEyebrow: "BPO scope",
       scopeTitle: "A complete Finance BPO scope",
@@ -1044,7 +955,7 @@ export const translations: Record<Lang, any> = {
         { n: "01", title: "Rigour & Legal Compliance", desc: "Strict application of Moroccan and international accounting, tax and audit standards." },
         { n: "02", title: "Proximity & Responsiveness", desc: "A human-scale firm in Aïn Chock with one dedicated point of contact for your file." },
         { n: "03", title: "End-to-End Support", desc: "From company formation to statutory audit, payroll and strategic advisory." },
-        { n: "04", title: "International Outlook", desc: "Seamless support for Moroccan entrepreneurs, foreign subsidiaries and international groups." },
+        { n: "04", title: "International Outlook", desc: "Support for Moroccan entrepreneurs, foreign subsidiaries and international groups." },
       ],
     },
 
@@ -1066,97 +977,10 @@ export const translations: Record<Lang, any> = {
       ],
     },
 
-    insights: {
-      eyebrow: "Insights & regulatory watch",
-      title: "Analysis that helps business leaders decide.",
-      subtitle: "Company law, tax, audit and offshoring: our perspective on Moroccan and international developments.",
-      category: "Category",
-      read: "Read article",
-      close: "Close",
-      featured: {
-        category: "Company Law",
-        date: "12 November 2026",
-        readTime: "6 min read",
-        title: "Setting up a company in Morocco: a strategic comparison of SARL, SARL AU and SAS",
-        excerpt: "Legal form, capital, governance and audit obligations: the criteria that determine the right choice at incorporation.",
-        body: [
-          "In Morocco, the legal form determines governance, tax treatment and financial statement audit obligations. The SARL remains the most common structure for SMEs: capital is freely set and shareholders' liability is limited to their contributions.",
-          "A SARL AU (single-member SARL) suits a solo entrepreneur or a wholly owned subsidiary: it provides a separate legal personality while keeping administration simple. A SAS — or SASU with one shareholder — offers maximum contractual flexibility in the articles.",
-          "The SA, finally, is suited to larger projects: minimum capital of MAD 300,000 without a public offering, structured governance and a statutory auditor from incorporation. In every case, upstream analysis helps avoid a costly restructuring a few months later.",
-        ],
-      },
-      items: [
-        {
-          category: "Tax",
-          date: "28 October 2026",
-          readTime: "5 min read",
-          title: "Morocco Finance Act: key tax measures and investment incentives",
-          excerpt: "What business owners and investors should anticipate for the next tax deadline.",
-          body: [
-            "The annual Finance Act regularly reshapes corporate tax, VAT and investment regime parameters. Active monitoring helps identify incentives available to priority sectors and export-oriented projects.",
-            "For groups, attention also turns to transfer pricing, required documentation and tax treaties applicable to cross-border flows.",
-            "Our recommendation: translate these changes into quantified scenarios before the year-end close, so investment and distribution decisions are made with full visibility.",
-          ],
-        },
-        {
-          category: "Audit",
-          date: "9 October 2026",
-          readTime: "7 min read",
-          title: "Statutory audit and internal audit: securing the growth of Moroccan SMEs",
-          excerpt: "Beyond the legal requirement, internal control becomes a steering and confidence lever.",
-          body: [
-            "A statutory auditor becomes mandatory once legal thresholds are reached, and from incorporation for companies limited by shares. But the value of audit goes well beyond compliance: it improves the reliability of financial information and the quality of decisions.",
-            "For a growing SME, mapping key processes — sales, purchases, payroll, cash — identifies risks before they turn into losses.",
-            "A proportionate internal audit system, combined with a rigorous statutory audit, also reassures banks, investors and foreign partners.",
-          ],
-        },
-        {
-          category: "Offshoring",
-          date: "22 September 2026",
-          readTime: "5 min read",
-          title: "Accounting outsourcing and Offshoring in Casablanca: building a high-performing back office",
-          excerpt: "Purchase-to-Pay, Order-to-Cash and reporting: how to organise a dedicated team in Morocco.",
-          body: [
-            "Outsourcing finance support functions to Morocco reduces costs while maintaining high quality, provided processes, controls and deliverables are clearly scoped.",
-            "A dedicated, French- and English-speaking team working in the same time zone as Europe makes daily collaboration with international finance teams straightforward.",
-            "Supervision by an audit firm ensures compliance with group standards and traceable processes — two conditions for a sustainable outsourcing relationship.",
-          ],
-        },
-      ],
-    },
-
-    faq: {
-      eyebrow: "Frequently asked questions",
-      title: "Answers before you take the first step.",
-      subtitle: "Company formation, capital, foreign investment, statutory audit and ongoing accounting.",
-      items: [
-        {
-          q: "How long does it take to set up a company in Morocco?",
-          a: "5 to 10 business days once the file is complete. This covers preparation of the articles, issuance of tax identifiers (IF / ICE), Trade Registry registration and legal publications.",
-        },
-        {
-          q: "Is there a minimum capital for a SARL or SARL AU?",
-          a: "No. The share capital of a SARL and a SARL AU is freely set by the shareholders. It should nevertheless match the project and can be increased later. An SA, by contrast, requires minimum capital of MAD 300,000 without a public offering.",
-        },
-        {
-          q: "Can a foreign investor set up a 100%-owned company in Morocco?",
-          a: "Yes, in nearly all sectors, with freedom to repatriate profits. We support legal structuring, exchange control formalities and bank account opening.",
-        },
-        {
-          q: "When is a statutory auditor mandatory?",
-          a: "Once statutory revenue thresholds are reached — notably MAD 50m excluding VAT for SARLs/SASs — or from incorporation for companies limited by shares (SA). The articles of association can also require an auditor below those thresholds.",
-        },
-        {
-          q: "Do you provide domiciliation and bookkeeping after incorporation?",
-          a: "Yes. We provide full support: bookkeeping, tax returns, payroll and CNSS declarations, as well as annual company secretarial services.",
-        },
-      ],
-    },
-
     contact: {
       eyebrow: "Get in touch / Request a quote",
       title: "Let's discuss your project and your deadlines.",
-      subtitle: "Tell us your story in a few lines. We'll get back to you within one business day, by email or on WhatsApp.",
+      subtitle: "Tell us your story in a few lines, by email or on WhatsApp.",
       fields: {
         help: "How can we help? *",
         helpPlaceholder: "Select a topic",
@@ -1234,7 +1058,7 @@ export const translations: Record<Lang, any> = {
       updated: "Last updated: 30 November 2026",
       back: "Back to home",
       question: "A question about this document?",
-      questionText: "Write to the firm — we reply within one business day.",
+      questionText: "Write to the firm — we reply to every message.",
       close: "Close",
       docs: [
         { id: "mentions-legales", label: "Legal notice" },

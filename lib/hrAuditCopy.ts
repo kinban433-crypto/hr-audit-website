@@ -48,7 +48,7 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
         "Audit · Advisory · Accounting · Tax & Legal · Offshoring — Casablanca",
       headline: "Setting up or scaling your company in Morocco",
       subheadline:
-        "From turnkey company formation in 5 to 10 business days to statutory audit, tax compliance, strategic advisory, and outsourced finance teams in Casablanca—delivering international rigor with close, responsive partnership since 2017.",
+        "From turnkey company formation in 5 to 10 business days to statutory audit, tax compliance, strategic advisory, and outsourced finance teams in Casablanca.",
       primaryCta: "Book a Consultation",
       secondaryCta: "Start a Company in Morocco →",
       facts: [
@@ -63,7 +63,7 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
       items: [
         {
           id: "local-track-record",
-          title: "Proven Local Track Record Since 2017",
+          title: "Established in Casablanca Since 2017",
           description:
             "Based in Casablanca (Aïn Chock), supporting Moroccan SMEs, executives, and foreign subsidiaries with dependable execution and local regulatory fluency.",
         },
@@ -83,7 +83,7 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
           id: "full-spectrum-continuity",
           title: "Full-Spectrum Execution Under One Roof",
           description:
-            "Seamless continuity from incorporation and day-to-day bookkeeping/payroll to audits, M&A/fundraising, and dedicated finance offshoring.",
+            "Continuity from incorporation and day-to-day bookkeeping/payroll to audits, M&A/fundraising, and dedicated finance offshoring.",
         },
       ],
     },
@@ -145,7 +145,7 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
         "Audit · Conseil · Comptabilité · Fiscalité & Juridique · Offshoring — Casablanca",
       headline: "Créer ou développer votre société au Maroc",
       subheadline:
-        "De la création d'entreprise clé en main en 5 à 10 jours ouvrés à l'audit légal, la conformité fiscale, le conseil financier et l'externalisation de fonctions finance à Casablanca—avec l'exigence de standards internationaux et la proximité d'un cabinet engagé depuis 2017.",
+        "De la création d'entreprise clé en main en 5 à 10 jours ouvrés à l'audit légal, la conformité fiscale, le conseil financier et l'externalisation de fonctions finance à Casablanca — avec l'exigence de standards internationaux et la proximité d'un cabinet engagé depuis 2017.",
       primaryCta: "Discuter de votre projet",
       secondaryCta: "Créer votre société au Maroc →",
       facts: [

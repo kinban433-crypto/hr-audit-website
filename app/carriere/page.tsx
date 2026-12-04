@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageH1 from "@/components/PageH1";
 import CareersPage from "@/components/pages/CareersPage";
 import { canonical } from "@/lib/site";
 
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <h1 className="sr-only">Carrières — Envoyez-nous votre CV</h1>
+      <PageH1 fr="Carrières — Envoyez-nous votre CV" en="Careers — Send us your CV" />
       <CareersPage />
     </>
   );

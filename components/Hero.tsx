@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import Icon from "./Icons";
-import Reveal from "./Reveal";
 import { useLang } from "./LanguageProvider";
 import { hrAuditCopy } from "@/lib/hrAuditCopy";
 
@@ -44,17 +43,17 @@ export default function Hero() {
 
       <div className="container-shell relative py-20 sm:py-28">
         <div className="max-w-[860px]">
-          <Reveal>
+          <div>
             <h1 className="text-[42px] font-semibold leading-[1.1] tracking-tight text-white sm:text-[58px] lg:text-[66px]">
               {copy.hero.headline}
             </h1>
-          </Reveal>
-          <Reveal delay={130}>
+          </div>
+          <div>
             <p className="mt-7 max-w-[720px] text-[14px] leading-[1.9] text-white/70 sm:text-[15px]">
               {copy.hero.subheadline}
             </p>
-          </Reveal>
-          <Reveal delay={190}>
+          </div>
+          <div>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a href="/contact" className="btn-copper">
                 {copy.hero.primaryCta} <Icon name="arrow" className="h-4 w-4" />
@@ -63,7 +62,7 @@ export default function Hero() {
                 {copy.hero.secondaryCta} <Icon name="arrow" className="h-4 w-4" />
               </a>
             </div>
-          </Reveal>
+          </div>
 
           {copy.hero.facts.length ? (
             <div className="mt-10 border-t border-white/10 pt-6">

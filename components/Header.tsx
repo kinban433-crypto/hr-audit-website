@@ -55,7 +55,6 @@ export default function Header() {
       "/offshoring": "offshoring",
       "/carriere": "careers",
       "/secteurs": "industries",
-      "/perspectives": "insights",
       "/about": "about",
       "/services": "services",
       "/contact": "contact",
@@ -82,7 +81,6 @@ export default function Header() {
     { label: t.nav.offshoring, href: "/offshoring", id: "offshoring" },
     { label: t.nav.careers, href: "/carriere", id: "careers" },
     { label: t.nav.industries, href: "/secteurs", id: "industries" },
-    { label: t.nav.insights, href: "/perspectives", id: "insights" },
     { label: t.nav.about, href: "/about", id: "about" },
   ];
 
