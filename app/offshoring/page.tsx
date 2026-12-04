@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <PageH1 fr="Offshoring et externalisation finance — HR AUDIT" en="Offshoring and finance outsourcing — HR AUDIT" />
+      <PageH1 fr="Offshoring et externalisation finance — HR AUDIT" en="Offshoring and finance outsourcing — HR AUDIT" visible className="mt-5 max-w-[860px] text-[2rem] font-semibold leading-[1.12] tracking-tight text-white sm:text-[2.5rem]" />
       <OffshoringPage />
     </>
   );

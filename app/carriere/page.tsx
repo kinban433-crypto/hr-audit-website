@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <PageH1 fr="Carrières — Envoyez-nous votre CV" en="Careers — Send us your CV" />
+      <PageH1 fr="Carrières — Envoyez-nous votre CV" en="Careers — Send us your CV" visible className="mt-5 max-w-[720px] text-[2rem] font-semibold leading-[1.12] tracking-tight text-navy sm:text-[2.5rem]" />
       <CareersPage />
     </>
   );

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <PageH1 fr="Création d'entreprise au Maroc — HR AUDIT" en="Company formation in Morocco — HR AUDIT" />
+      <PageH1 fr="Création d'entreprise au Maroc — HR AUDIT" en="Company formation in Morocco — HR AUDIT" visible className="mt-5 max-w-[820px] text-[2rem] font-semibold leading-[1.1] tracking-tight text-navy sm:text-[2.5rem]" />
       <CreationPage />
     </>
   );

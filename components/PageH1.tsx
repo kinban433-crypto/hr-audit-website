@@ -2,8 +2,18 @@
 
 import { useLang } from "@/components/LanguageProvider";
 
-/** Screen-reader H1 that follows the selected language. */
-export default function PageH1({ fr, en }: { fr: string; en: string }) {
+/** H1 that follows the selected language; sr-only by default, or visible when `visible` is set. */
+export default function PageH1({
+  fr,
+  en,
+  visible = false,
+  className = "",
+}: {
+  fr: string;
+  en: string;
+  visible?: boolean;
+  className?: string;
+}) {
   const { lang } = useLang();
-  return <h1 className="sr-only">{lang === "fr" ? fr : en}</h1>;
+  return <h1 className={visible ? className : "sr-only"}>{lang === "fr" ? fr : en}</h1>;
 }

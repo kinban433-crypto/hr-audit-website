@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <PageH1 fr="Nos expertises — HR AUDIT, Casablanca" en="Our services — HR AUDIT, Casablanca" />
+      <PageH1 fr="Nos expertises — HR AUDIT, Casablanca" en="Our services — HR AUDIT, Casablanca" visible className="heading-corporate mt-5 max-w-[720px]" />
       <ServicesPage />
     </>
   );
