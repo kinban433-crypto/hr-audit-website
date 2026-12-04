@@ -11,7 +11,7 @@ export default function HomeCta() {
           <h2 className="text-[26px] font-semibold tracking-tight">{t.contact.title}</h2>
           <p className="mt-2 max-w-[520px] text-[13px] text-white/60">{t.contact.subtitle}</p>
         </div>
-        <a href="/contact" className="btn-copper">{t.nav.contact} →</a>
+        <a href="/contact" className="btn-copper">{t.nav.contact}</a>
       </div>
     </section>
   );

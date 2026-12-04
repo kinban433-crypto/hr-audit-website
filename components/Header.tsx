@@ -40,7 +40,7 @@ export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [active, setActive] = useState("about");
 
-  const sections = ["about", "services", "creation", "offshoring", "careers", "industries", "insights", "contact"];
+  const sections = ["about", "services", "creation", "offshoring", "careers", "industries", "contact"];
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 18);
