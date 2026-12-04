@@ -43,8 +43,7 @@ export default function Hero() {
 
       <div className="container-shell relative py-20 sm:py-28">
         <div className="max-w-[860px]">
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-copper">{copy.hero.eyebrow}</p>
-          <div className="mt-6">
+          <div>
             <h1 className="text-[42px] font-semibold leading-[1.1] tracking-tight text-white sm:text-[58px] lg:text-[66px]">
               {copy.hero.headline}
             </h1>

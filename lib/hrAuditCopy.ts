@@ -8,7 +8,6 @@ export interface HeroFact {
 }
 
 export interface HeroCopy {
-  eyebrow: string;
   headline: string;
   subheadline: string;
   primaryCta: string;
@@ -44,8 +43,6 @@ export interface HrAuditLocaleContent {
 export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
   en: {
     hero: {
-      eyebrow:
-        "Casablanca · Audit · Accounting · Tax & Legal · Offshoring",
       headline: "Set up or scale your company in Morocco",
       subheadline: "",
       primaryCta: "Book a Consultation",
@@ -139,8 +136,6 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
 
   fr: {
     hero: {
-      eyebrow:
-        "Casablanca · Audit · Conseil · Comptabilité · Fiscalité & Juridique · Offshoring",
       headline: "Créez ou développez votre société au Maroc",
       subheadline: "",
       primaryCta: "Discuter de votre projet",
