@@ -45,11 +45,11 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
   en: {
     hero: {
       eyebrow:
-        "Audit · Advisory · Accounting · Tax & Legal · Offshoring — Casablanca",
-      headline: "Setting up or scaling your company in Morocco",
+        "Casablanca · Audit · Accounting · Tax & Legal · Offshoring",
+      headline: "Set up or scale your company in Morocco",
       subheadline: "",
       primaryCta: "Book a Consultation",
-      secondaryCta: "Start a Company in Morocco →",
+      secondaryCta: "Start a Company in Morocco",
       facts: [
         { id: "turnkey-creation", n: "01", value: "5–10 days", label: "Turnkey company creation in Morocco" },
         { id: "expertise-domains", n: "02", value: "10+", label: "Accounting, tax & legal expertise domains" },
@@ -140,11 +140,11 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
   fr: {
     hero: {
       eyebrow:
-        "Audit · Conseil · Comptabilité · Fiscalité & Juridique · Offshoring — Casablanca",
-      headline: "Créer ou développer votre société au Maroc",
+        "Casablanca · Audit · Conseil · Comptabilité · Fiscalité & Juridique · Offshoring",
+      headline: "Créez ou développez votre société au Maroc",
       subheadline: "",
       primaryCta: "Discuter de votre projet",
-      secondaryCta: "Créer votre société au Maroc →",
+      secondaryCta: "Créer votre société au Maroc",
       facts: [
         { id: "turnkey-creation", n: "01", value: "5 à 10 jours", label: "Création de société clé en main au Maroc" },
         { id: "expertise-domains", n: "02", value: "10+", label: "Domaines d'expertise comptable, fiscale & juridique" },
