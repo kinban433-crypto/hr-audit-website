@@ -44,7 +44,7 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
   en: {
     hero: {
       headline: "Set up or scale your company in Morocco",
-      subheadline: "",
+      subheadline: "Audit, accounting, tax and offshoring under one roof in Casablanca.",
       primaryCta: "Book a Consultation",
       secondaryCta: "Start a Company in Morocco",
       facts: [
@@ -137,7 +137,7 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
   fr: {
     hero: {
       headline: "Créez ou développez votre société au Maroc",
-      subheadline: "",
+      subheadline: "Audit, comptabilité, fiscalité et offshoring, un seul interlocuteur à Casablanca.",
       primaryCta: "Discuter de votre projet",
       secondaryCta: "Créer votre société au Maroc",
       facts: [
