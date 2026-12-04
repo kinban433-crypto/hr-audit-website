@@ -12,10 +12,6 @@ export default function ServicesPillars() {
   return (
     <section className="border-y border-line bg-white">
       <div className="container-shell py-20 sm:py-24">
-        <Reveal>
-          <h2 className="heading-corporate mt-5 max-w-[720px]">{copy.services.heading}</h2>
-        </Reveal>
-
         <div className="mt-12 grid gap-px border border-line bg-line lg:grid-cols-3">
           {copy.services.pillars.map((pillar, i) => (
             <Reveal
