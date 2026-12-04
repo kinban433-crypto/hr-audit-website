@@ -47,15 +47,13 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
       eyebrow:
         "Audit · Advisory · Accounting · Tax & Legal · Offshoring — Casablanca",
       headline: "Setting up or scaling your company in Morocco",
-      subheadline:
-        "From turnkey company formation in 5 to 10 business days to statutory audit, tax compliance, strategic advisory, and outsourced finance teams in Casablanca.",
+      subheadline: "",
       primaryCta: "Book a Consultation",
       secondaryCta: "Start a Company in Morocco →",
       facts: [
-        { id: "since-2017", n: "01", value: "2017", label: "Established in Casablanca (RC 375243)" },
-        { id: "turnkey-creation", n: "02", value: "5–10 days", label: "Turnkey company creation in Morocco" },
-        { id: "expertise-domains", n: "03", value: "10+", label: "Accounting, tax & legal expertise domains" },
-        { id: "dedicated-support", n: "04", value: "100%", label: "Dedicated support for SMEs & foreign investors" },
+        { id: "turnkey-creation", n: "01", value: "5–10 days", label: "Turnkey company creation in Morocco" },
+        { id: "expertise-domains", n: "02", value: "10+", label: "Accounting, tax & legal expertise domains" },
+        { id: "dedicated-support", n: "03", value: "100%", label: "Dedicated support for SMEs & foreign investors" },
       ],
     },
     valueProposition: {
@@ -144,15 +142,13 @@ export const hrAuditCopy: Record<Locale, HrAuditLocaleContent> = {
       eyebrow:
         "Audit · Conseil · Comptabilité · Fiscalité & Juridique · Offshoring — Casablanca",
       headline: "Créer ou développer votre société au Maroc",
-      subheadline:
-        "De la création d'entreprise clé en main en 5 à 10 jours ouvrés à l'audit légal, la conformité fiscale, le conseil financier et l'externalisation de fonctions finance à Casablanca — avec l'exigence de standards internationaux et la proximité d'un cabinet engagé depuis 2017.",
+      subheadline: "",
       primaryCta: "Discuter de votre projet",
       secondaryCta: "Créer votre société au Maroc →",
       facts: [
-        { id: "since-2017", n: "01", value: "2017", label: "Immatriculé à Casablanca (RC 375243)" },
-        { id: "turnkey-creation", n: "02", value: "5 à 10 jours", label: "Création de société clé en main au Maroc" },
-        { id: "expertise-domains", n: "03", value: "10+", label: "Domaines d'expertise comptable, fiscale & juridique" },
-        { id: "dedicated-support", n: "04", value: "100%", label: "Accompagnement dédié PME & investisseurs étrangers" },
+        { id: "turnkey-creation", n: "01", value: "5 à 10 jours", label: "Création de société clé en main au Maroc" },
+        { id: "expertise-domains", n: "02", value: "10+", label: "Domaines d'expertise comptable, fiscale & juridique" },
+        { id: "dedicated-support", n: "03", value: "100%", label: "Accompagnement dédié PME & investisseurs étrangers" },
       ],
     },
     valueProposition: {

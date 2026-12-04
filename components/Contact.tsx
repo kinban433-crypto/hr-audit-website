@@ -105,7 +105,6 @@ export default function Contact() {
       <div className="container-shell">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-end">
           <Reveal>
-            <span className="eyebrow">{t.contact.eyebrow}</span>
             <h2 className="heading-corporate mt-5">{t.contact.title}</h2>
           </Reveal>
           <Reveal delay={80}>

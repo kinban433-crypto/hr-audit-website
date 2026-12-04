@@ -14,7 +14,6 @@ export default function FirmIntro() {
       <div className="container-shell">
         <div className="grid gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-20">
           <Reveal from="left">
-            <span className="eyebrow">HR AUDIT</span>
             <h2 className="heading-corporate mt-5">{copy.valueProposition.heading}</h2>
             <p className="mt-6 max-w-[360px] text-[13px] leading-[1.9] text-navy/55">
               {t.firm.p2}

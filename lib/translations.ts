@@ -188,7 +188,6 @@ export const translations: Record<Lang, any> = {
     },
 
     formation: {
-      eyebrow: "Création d'entreprise au Maroc",
       title: "Créez votre société au Maroc, sans zone d'ombre.",
       subtitle: "Du choix de la forme juridique à la publication légale, chaque étape est cadrée et sécurisée.",
       why: {
@@ -792,7 +791,6 @@ export const translations: Record<Lang, any> = {
     },
 
     formation: {
-      eyebrow: "Company formation in Morocco",
       title: "Set up your company in Morocco, with no blind spots.",
       subtitle: "From choosing the legal form to legal publication, every step is scoped and secured.",
       why: {

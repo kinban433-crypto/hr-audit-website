@@ -50,7 +50,6 @@ export default function Industries() {
       <div className="container-shell">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-end">
           <Reveal>
-            <span className="eyebrow">{t.industries.eyebrow}</span>
             <h2 className="heading-corporate mt-5">{t.industries.title}</h2>
           </Reveal>
           <Reveal delay={80}>
@@ -85,17 +84,6 @@ export default function Industries() {
             </article>
           ))}
         </div>
-
-        <Reveal>
-          <div className="mt-6 grid gap-px border-l border-t border-line sm:grid-cols-2 lg:grid-cols-4">
-            {t.industries.items.map((item: any, i: number) => (
-              <div key={item.title} className="flex items-center gap-3 border-b border-r border-line bg-white px-4 py-3">
-                <span className="text-[10px] font-bold tabular-nums text-copper">{String(i + 1).padStart(2, "0")}</span>
-                <span className="text-[11px] font-semibold leading-snug text-navy/70">{item.title}</span>
-              </div>
-            ))}
-          </div>
-        </Reveal>
       </div>
     </section>
   );

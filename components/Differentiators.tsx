@@ -11,7 +11,6 @@ export default function Differentiators() {
     <section className="bg-white py-20 sm:py-24">
       <div className="container-shell">
         <Reveal>
-          <span className="eyebrow">{t.differentiators.eyebrow}</span>
           <h2 className="heading-corporate mt-5">{t.differentiators.title}</h2>
         </Reveal>
         <div className="mt-12 grid gap-px border-l border-t border-line sm:grid-cols-2 lg:grid-cols-4">

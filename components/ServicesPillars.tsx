@@ -13,7 +13,6 @@ export default function ServicesPillars() {
     <section className="border-y border-line bg-white">
       <div className="container-shell py-20 sm:py-24">
         <Reveal>
-          <span className="eyebrow">HR AUDIT</span>
           <h2 className="heading-corporate mt-5 max-w-[720px]">{copy.services.heading}</h2>
         </Reveal>
 

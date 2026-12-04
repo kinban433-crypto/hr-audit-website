@@ -17,7 +17,6 @@ export default function ServicesMatrix() {
       <div className="container-shell">
         <div className="grid gap-8 lg:grid-cols-[1.15fr_.85fr] lg:items-end">
           <Reveal>
-            <span className="eyebrow">{t.services.eyebrow}</span>
             <h2 className="heading-corporate mt-5">{t.services.title}</h2>
           </Reveal>
           <Reveal delay={80}>

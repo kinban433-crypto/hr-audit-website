@@ -26,7 +26,6 @@ export default function CompanyFormation() {
       <div className="container-shell">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-end">
           <Reveal>
-            <span className="eyebrow">{f.eyebrow}</span>
             <h2 className="heading-corporate mt-5">{f.title}</h2>
           </Reveal>
           <Reveal delay={80}>
@@ -37,7 +36,6 @@ export default function CompanyFormation() {
         {/* A. Why a chartered accountant */}
         <div className="mt-14 grid gap-8 border-y border-line py-12 lg:grid-cols-[.85fr_1.15fr] lg:gap-20">
           <Reveal>
-            <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-copper">01 / {f.eyebrow}</span>
             <h3 className="mt-4 text-[26px] font-semibold leading-tight tracking-tight text-navy sm:text-[32px]">
               {f.why.title}
             </h3>

@@ -50,7 +50,6 @@ export default function Careers() {
       <div className="container-shell">
         <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-end">
           <Reveal>
-            <span className="eyebrow">{c.eyebrow}</span>
             <h2 className="heading-corporate mt-5">{c.title}</h2>
             <p className="mt-5 max-w-[680px] text-[13px] leading-[1.9] text-navy/60">{c.intro}</p>
           </Reveal>
@@ -71,10 +70,6 @@ export default function Careers() {
                 {c.photoTag}
               </span>
             </div>
-            <div className="absolute inset-x-0 bottom-0 border-t border-white/20 bg-teal-deep/75 p-7 backdrop-blur-sm">
-              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-copper-300">{c.photoLabel}</p>
-              <p className="mt-2 text-[13px] leading-relaxed text-white/70">{c.photoNote}</p>
-            </div>
           </div>
 
           {/* Application form */}
@@ -90,7 +85,6 @@ export default function Careers() {
               <>
                 <div className="flex items-center justify-between border-b border-line pb-5">
                   <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-navy">{c.title}</span>
-                  <span className="text-[10px] tabular-nums text-navy/40">01 — 05</span>
                 </div>
 
                 <div className="mt-6 grid gap-5 sm:grid-cols-2">
@@ -144,7 +138,6 @@ export default function Careers() {
                     <button type="button" onClick={send} className="btn-copper w-full !rounded-sm">
                       {c.send} <Icon name="arrow" className="h-4 w-4" />
                     </button>
-                    <p className="mt-4 text-[10px] leading-relaxed text-navy/40">{c.note}</p>
                   </div>
                 </div>
               </>

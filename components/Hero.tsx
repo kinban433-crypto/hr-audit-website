@@ -48,11 +48,13 @@ export default function Hero() {
               {copy.hero.headline}
             </h1>
           </div>
-          <div>
-            <p className="mt-7 max-w-[720px] text-[14px] leading-[1.9] text-white/70 sm:text-[15px]">
-              {copy.hero.subheadline}
-            </p>
-          </div>
+          {copy.hero.subheadline ? (
+            <div>
+              <p className="mt-7 max-w-[720px] text-[14px] leading-[1.9] text-white/70 sm:text-[15px]">
+                {copy.hero.subheadline}
+              </p>
+            </div>
+          ) : null}
           <div>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a href="/contact" className="btn-copper">

@@ -12,7 +12,7 @@ export default function Footer() {
   return (
     <footer className="bg-teal-deep text-white">
       <div className="container-shell pt-16">
-        <div className="grid gap-12 border-b border-white/10 pb-14 md:grid-cols-2 lg:grid-cols-[1.35fr_.8fr_1fr_1.15fr]">
+        <div className="grid gap-12 border-b border-white/10 pb-14 md:grid-cols-2 lg:grid-cols-[1.35fr_.8fr_1fr]">
           {/* Brand */}
           <div>
             <Logo variant="light" className="h-[56px] w-[205px]" />
@@ -46,13 +46,6 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Legal */}
-          <div>
-            <h3 className="border-b border-white/10 pb-3 text-[11px] font-bold uppercase tracking-[0.16em] text-copper-300">{t.footer.legalTitle}</h3>
-            <div className="mt-5 space-y-3 text-[11px] leading-[1.8] text-white/50">
-              <p className="font-semibold text-white/75">SARL AU</p>
-            </div>
-          </div>
         </div>
 
         <div className="flex items-center justify-between py-6">

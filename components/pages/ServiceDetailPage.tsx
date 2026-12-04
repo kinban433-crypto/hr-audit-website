@@ -309,7 +309,6 @@ export default function ServiceDetailPage({ slug }: { slug: string }) {
           <Reveal>
             <div className="grid gap-8 border border-line bg-white p-8 sm:p-12 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
               <div>
-                <span className="eyebrow">HR AUDIT</span>
                 <h2 className="mt-4 text-[26px] font-semibold leading-tight tracking-tight text-navy sm:text-[32px]">
                   {copy.ctaTitle}
                 </h2>

@@ -16,7 +16,6 @@ export default function Offshoring() {
         <div className="container-shell grid gap-12 lg:grid-cols-[1.25fr_.75fr] lg:items-end">
           <div>
             <div>
-              <span className="eyebrow !text-copper-300">{o.eyebrow}</span>
               <h2 className="mt-5 max-w-[860px] text-[32px] font-semibold leading-[1.12] tracking-tight text-white sm:text-[44px]">
                 {o.title}
               </h2>
@@ -47,7 +46,6 @@ export default function Offshoring() {
       <section className="bg-white py-20 sm:py-24">
         <div className="container-shell">
           <Reveal>
-            <span className="eyebrow">{o.whyEyebrow}</span>
             <h2 className="heading-corporate mt-5">{o.whyTitle}</h2>
           </Reveal>
           <div className="mt-12 grid gap-px border-l border-t border-line sm:grid-cols-2 lg:grid-cols-4">
@@ -72,7 +70,6 @@ export default function Offshoring() {
         <div className="container-shell">
           <div className="grid gap-8 lg:grid-cols-[1.15fr_.85fr] lg:items-end">
             <Reveal>
-              <span className="eyebrow">{o.scopeEyebrow}</span>
               <h2 className="heading-corporate mt-5">{o.scopeTitle}</h2>
             </Reveal>
             <Reveal delay={80}>
@@ -101,7 +98,6 @@ export default function Offshoring() {
       <section className="bg-white py-20 sm:py-24">
         <div className="container-shell">
           <Reveal>
-            <span className="eyebrow">{o.processEyebrow}</span>
             <h2 className="heading-corporate mt-5">{o.processTitle}</h2>
           </Reveal>
           <div className="relative mt-12">
